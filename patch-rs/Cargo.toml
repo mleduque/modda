@@ -10,9 +10,9 @@ license = "MIT"
 edition = "2018"
 
 [dependencies]
-nom = "7.1.0"
-nom_locate = "4.0.0"
-chrono = "0.4.45"
+nom = "7.1.3"
+nom_locate = "4.2.0"
+chrono = "0.4.46"
 
 [dev-dependencies]
 pretty_assertions = "1.0.0"
