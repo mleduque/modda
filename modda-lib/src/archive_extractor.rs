@@ -370,7 +370,7 @@ fn extract_zip_archive<P: AsRef<Path>>(zip_archive: &mut ZipArchive<BufReader<Fi
 
         let outpath = directory.as_ref().join(filepath);
 
-        if file.name().ends_with('/') {
+        if file.is_dir() {
             fs::create_dir_all(&outpath)?;
         } else {
             if let Some(p) = outpath.parent() {
